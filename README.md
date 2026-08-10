@@ -15,13 +15,13 @@ Tell it the time, and cinema does the rest.
 
 A tiny JavaScript library to print colorful ASCII art in the browser console.
 
-### 🦫 [Philippe Marmotte](https://philippemarmotte.thomaspericoi.com)
+### 🦫 [Philippe Marmotte](https://philippe-marmotte.thomaspericoi.com)
 
-A generator for absurd yet surprisingly credible French identities.
+A generator for absurd yet surprisingly credible French identities I made for my friends.
 
-### 🏙️ [Lorraine Ipsum](https://lorraineipsum.thomaspericoi.com)
+### 🏙️ [Lorraine Ipsum](https://lorraine-ipsum.thomaspericoi.com)
 
-Lorem ipsum made entirely from towns in Lorraine.
+Lorem ipsum made entirely from towns in Lorraine. Just for the pun.
 
 ## 🛠️ What I do when I'm being paid?
 
