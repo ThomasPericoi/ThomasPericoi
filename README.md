@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Thomas 👋
 
-<!--
-**ThomasPericoi/ThomasPericoi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **front-end & WordPress developer** with 10+ years of experience building websites, interfaces and digital experiences.
 
-Here are some ideas to get you started:
+Most of my professional work lives in private repositories, so this GitHub is mostly where I build experiments, small tools, and things that are **delightfully unnecessary**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧪 Things I've made
+
+### 🎬 [Reel Time](https://reel-time.thomaspericoi.com)
+
+A talking clock made from movie scenes.
+Tell it the time, and cinema does the rest.
+
+### 🖨️ [ASCII Printer](https://github.com/ThomasPericoi/ascii-printer)
+
+A tiny JavaScript library to print colorful ASCII art in the browser console.
+
+### 🦫 [Philippe Marmotte](https://philippemarmotte.thomaspericoi.com)
+
+A generator for absurd yet surprisingly credible French identities.
+
+### 🏙️ [Lorraine Ipsum](https://lorraineipsum.thomaspericoi.com)
+
+Lorem ipsum made entirely from towns in Lorraine.
+
+## 🛠️ What I do when I'm being paid?
+
+**Front-end development · WordPress · WooCommerce · JavaScript · PHP**
+UX · Performance · Accessibility · SEO · A/B Testing
+
+I like getting involved before the development starts: understanding the problem, questioning the solution, and finding something that makes sense for both users and developers.
+
+## 👋 Elsewhere
+
+🌐 [thomaspericoi.com](https://thomaspericoi.com)
+💼 [LinkedIn](https://www.linkedin.com/in/thomaspericoi/)
