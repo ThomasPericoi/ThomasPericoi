@@ -6,10 +6,13 @@ Most of my professional work lives in private repositories, so this GitHub is mo
 
 ## 🧪 Things I've made
 
+### 🎤 [LyricsGuessr](https://lyrics-guessr.thomaspericoi.com)
+
+A daily browser game in which you need to find the song title, one word at a time.
+
 ### 🎬 [Reel Time](https://reel-time.thomaspericoi.com)
 
 A talking clock made from movie scenes.
-Tell it the time, and cinema does the rest.
 
 ### 🖨️ [ASCII Printer](https://github.com/ThomasPericoi/ascii-printer)
 
